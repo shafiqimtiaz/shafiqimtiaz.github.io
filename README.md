@@ -5,7 +5,7 @@ Ontario, Canada · [Full portfolio](https://shafiqimtiaz.vercel.app/) · [GitHub
 
 I build production software that connects complex systems and makes difficult workflows easier. My focus spans **multi-agent AI, LLM integration, enterprise integrations, distributed services, developer tooling, and user-facing products**.
 
-This repository powers the companion portfolio at **[shafiqimtiaz.github.io](https://shafiqimtiaz.github.io/)**. My more detailed portfolio and case studies live at **[shafiqimtiaz.vercel.app](https://shafiqimtiaz.vercel.app/)**.
+This repository hosts the project pages for my Chrome extensions. Its home page redirects to my portfolio at **[shafq.dev](https://shafq.dev/)**.
 
 ## Currently
 
@@ -73,7 +73,7 @@ This is a **static GitHub Pages site**, separate from the source of my main Verc
 
 ```text
 .
-├── index.html              # Portfolio homepage
+├── index.html              # Redirect to shafq.dev
 ├── DESIGN.md               # Design tokens and UI conventions
 ├── clean-bookmarks/        # Product presentation
 ├── dash-reader/            # Product presentation
@@ -96,7 +96,7 @@ To validate the current showcase structure (Node.js required):
 node verify-redesign.mjs
 ```
 
-Publishing occurs through GitHub Pages from this repository. For content updates, keep the homepage and this README consistent with the [main portfolio](https://shafiqimtiaz.vercel.app/); retain the project presentation URLs and follow [DESIGN.md](./DESIGN.md).
+Publishing occurs through GitHub Pages from this repository. For content updates, keep this README consistent with the [main portfolio](https://shafq.dev/); retain the project presentation URLs and follow [DESIGN.md](./DESIGN.md).
 
 ---
 

@@ -21,11 +21,7 @@ for (const [name, html] of contents) {
   seenDesigns.add(config.design);
 }
 assert.equal(seenDesigns.size, 3, 'decks must use three distinct design directions');
-assert.match(root, /<h3 id="p2-title">dash-reader<\/h3>/, 'root project label must use Dash Reader slug');
-assert.match(root, /href="\.\/dash-reader\/"/, 'root deck link must use dash-reader path');
-assert.match(root, /github\.com\/shafiqimtiaz\/dash-reader/, 'root source link must use dash-reader repository');
-assert.doesNotMatch(root, /github\.com\/shafiqimtiaz\/rapid-reader/, 'root source link must not use old repository path');
-assert.match(root, /property="og:image"/, 'root Open Graph image metadata missing');
-assert.match(root, /name="twitter:card"/, 'root Twitter card metadata missing');
-assert.match(root, /rel="apple-touch-icon"/, 'root Apple touch icon metadata missing');
+assert.match(root, /http-equiv="refresh" content="0; url=https:\/\/shafq\.dev\/"/, 'root redirect missing');
+assert.match(root, /rel="canonical" href="https:\/\/shafq\.dev\/"/, 'root canonical link missing');
+assert.match(root, /<a href="https:\/\/shafq\.dev\/">/, 'root fallback link missing');
 console.log('redesign structure: PASS');
